@@ -40,3 +40,4 @@ I just wanted to have something that works in most cases. BleemSync cannot get i
 - Make sure you followed every step correctly.
 - Read the [BleemSync FAQ](https://github.com/pathartl/BleemSync#frequently-asked-questions).
 - It may be a problem with one of your games.
+- Open an issue in this repo or the BleemSync one depending on the problem.
