@@ -1,5 +1,7 @@
 # Prepare your USB device
 
+Get a USB key. Here is a [list of known devices](https://docs.google.com/spreadsheets/d/1saluXC8jfWhOVT9-JXj1Kd62hL2WGtCX6zErY6AElco/edit#gid=0) to make a choice.
+
 - Format your USB device to FAT-32 and name it `SONY`.
 - Download the latest [BleemSync release](https://github.com/pathartl/BleemSync/releases) corresponding to your operating system.
 - Unzip these files on your USB device.
@@ -16,6 +18,8 @@
 
 > Your file names must not contain any spaces or special characters. A good filename would be something like `Final-Fantasy-VII-CD-1.bin` for instance.
 
+Once you've added / removed the games you wanted, you have to run BleemSync executable (which is located in the `BleemSync` folder at the root of your USB key). More on this [here](https://github.com/pathartl/BleemSync#synchronization).
+
 # My game doesn't have any `.cue` files
 
 This happens. PS1 Game Manager can try to generate these files for you.
@@ -30,3 +34,9 @@ PS1 Game Manager also automatically creates a placeholder image and `Game.ini` f
 ## Why does PS1 Game Manager generates a `Game.ini` file when BleenSync can make one by gathering information from its database?
 
 I just wanted to have something that works in most cases. BleemSync cannot get information of multi-track games and you have to wait for it to fail on every track file for the process to end. If you want to use BleemSync to fetch your game information, just delete the placeholder image and the `Game.ini` file in the game folder and run BleemSync.
+
+# It doesn't work!
+
+- Make sure you followed every step correctly.
+- Read the [BleemSync FAQ](https://github.com/pathartl/BleemSync#frequently-asked-questions).
+- It may be a problem with one of your games.
